@@ -26,5 +26,3 @@ C# Windows Forms kullanılarak geliştirilmiş TCP tabanlı temel sohbet uygulam
 ### 2. Gerçek Zamanlı Mesajlaşma
 ![Ekran Görüntüsü 2](resim2.png)
 
-### 3. Sohbet Geçmişini Kaydetme ve Temizleme
-![Ekran Görüntüsü 3](resim3.png)
