@@ -24,6 +24,7 @@ namespace YMH219_ChatApp
             btnStartServer.Click += btnStartServer_Click;
             btnConnectClient.Click += btnConnectClient_Click;
             btnDisconnect.Click += btnDisconnect_Click;
+            btnClear.Click += btnClear_Click;
             btnSend.Click += btnSend_Click;
             txtMessage.KeyDown += txtMessage_KeyDown;
             FormClosing += Form1_FormClosing;
@@ -125,6 +126,11 @@ namespace YMH219_ChatApp
             SetConnectionUiState(connected: false);
             SetStatus("Durum: Bağlantı kapatıldı");
             AppendChat("[Sistem] Bağlantı sonlandırıldı.");
+        }
+
+        private void btnClear_Click(object sender, EventArgs e)
+        {
+            rtbChat.Clear();
         }
 
         private async void btnSend_Click(object sender, EventArgs e)

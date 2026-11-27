@@ -16,6 +16,7 @@ namespace YMH219_ChatApp
         private Button btnStartServer;
         private Button btnConnectClient;
         private Button btnDisconnect;
+        private Button btnClear;
         private Label lblStatus;
         private RichTextBox rtbChat;
         private Panel panelBottom;
@@ -41,6 +42,7 @@ namespace YMH219_ChatApp
             this.btnStartServer = new Button();
             this.btnConnectClient = new Button();
             this.btnDisconnect = new Button();
+            this.btnClear = new Button();
             this.lblStatus = new Label();
             this.rtbChat = new RichTextBox();
             this.panelBottom = new Panel();
@@ -118,12 +120,23 @@ namespace YMH219_ChatApp
             this.btnDisconnect.Size = new Size(85, 30);
             this.btnDisconnect.Cursor = Cursors.Hand;
 
+            // btnClear
+            this.btnClear.Text = "Temizle";
+            this.btnClear.BackColor = Color.FromArgb(100, 116, 139);
+            this.btnClear.ForeColor = Color.White;
+            this.btnClear.FlatStyle = FlatStyle.Flat;
+            this.btnClear.FlatAppearance.BorderSize = 0;
+            this.btnClear.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.btnClear.Location = new Point(558, 52);
+            this.btnClear.Size = new Size(85, 28);
+            this.btnClear.Cursor = Cursors.Hand;
+
             // lblStatus
             this.lblStatus.Text = "Durum: Bağlantı yok";
             this.lblStatus.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
             this.lblStatus.ForeColor = Color.FromArgb(15, 118, 110);
             this.lblStatus.Location = new Point(14, 54);
-            this.lblStatus.Size = new Size(630, 26);
+            this.lblStatus.Size = new Size(530, 26);
             this.lblStatus.TextAlign = ContentAlignment.MiddleLeft;
 
             this.panelTop.Controls.Add(this.lblIp);
@@ -133,6 +146,7 @@ namespace YMH219_ChatApp
             this.panelTop.Controls.Add(this.btnStartServer);
             this.panelTop.Controls.Add(this.btnConnectClient);
             this.panelTop.Controls.Add(this.btnDisconnect);
+            this.panelTop.Controls.Add(this.btnClear);
             this.panelTop.Controls.Add(this.lblStatus);
 
             // rtbChat
