@@ -1,29 +1,30 @@
-YMH219-ChatApp
+# YMH219 - ChatApp
 
-C# Windows Forms ve TCP soket (TcpListener / TcpClient) kullanılarak geliştirilmiş masaüstü sohbet uygulaması.
+| Ad Soyad | Öğrenci Numarası | Dersin Adı |
+| :--- | :--- | :--- |
+| [Melike Keke] | [250541003] | YMH219 |
 
-Teknolojiler
-* C# / .NET Windows Forms
-* Visual Studio
-* System.Net.Sockets (TCP)
+C# Windows Forms kullanılarak geliştirilmiş TCP tabanlı temel sohbet uygulaması.
 
-Kurulum ve Çalıştırma
-1. Depoyu indirin veya klonlayın.
-2. .slnx veya .csproj dosyasını Visual Studio ile açın.
-3. F5 ile çalıştırıp ikinci bir pencere açarak yerel ağda bağlantı kurun.
+## Özellikler
+- **Sunucu ve İstemci Modu:** Belirtilen port üzerinden sunucu başlatma ve IP/Port bilgisiyle sunucuya bağlanma.
+- **Gerçek Zamanlı Mesajlaşma:** `TcpClient`, `TcpListener` ve `NetworkStream` üzerinden mesaj gönderme ve alma.
+- **Sohbet Ekranını Temizleme:** Sohbet geçmişini tek tıkla temizleme (`Temizle` butonu).
+- **Sohbeti `.txt` Dosyasına Kaydetme:** Sohbet geçmişini metin belgesi olarak bilgisayara kaydetme (`Kaydet` butonu).
 
-Özellikler
-* Sunucu başlatma, istemci olarak bağlanma ve bağlantıyı kapatma
-* Saat damgalı anlık mesaj gönderme ve alma
-* Bağlantı durumu ve sistem bilgilendirmeleri
+## Kullanım
+1. Projeyi Visual Studio ile açın ve çalıştırın.
+2. Sunucu tarafında port numarasını girip **Sunucuyu Başlat** butonuna basın.
+3. İstemci tarafında IP ve port bilgisini girip **Bağlan** butonuna basın.
+4. Mesaj kutusuna yazarak **Gönder** butonu veya `Enter` tuşu ile mesajlaşın.
 
-Ekran Görüntüleri
-![Görsel 1](gorsel1.png)
-![Görsel 2](gorsel2.png)
+## Ekran Görüntüleri
 
-Notlar
-* Yerel testlerde varsayılan olarak 127.0.0.1 adresi ve 5000 portu kullanılabilir.
+### 1. Sunucu ve İstemci Bağlantısı
+![Ekran Görüntüsü 1](resim1.png)
 
-Öğrenci Bilgileri
-* Ad Soyad: Melike Keke
-* Numara: 250541003
+### 2. Gerçek Zamanlı Mesajlaşma
+![Ekran Görüntüsü 2](resim2.png)
+
+### 3. Sohbet Geçmişini Kaydetme ve Temizleme
+![Ekran Görüntüsü 3](resim3.png)
