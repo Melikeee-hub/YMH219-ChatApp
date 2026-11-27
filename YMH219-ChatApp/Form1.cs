@@ -25,6 +25,7 @@ namespace YMH219_ChatApp
             btnConnectClient.Click += btnConnectClient_Click;
             btnDisconnect.Click += btnDisconnect_Click;
             btnClear.Click += btnClear_Click;
+            btnSave.Click += btnSave_Click;
             btnSend.Click += btnSend_Click;
             txtMessage.KeyDown += txtMessage_KeyDown;
             FormClosing += Form1_FormClosing;
@@ -131,6 +132,35 @@ namespace YMH219_ChatApp
         private void btnClear_Click(object sender, EventArgs e)
         {
             rtbChat.Clear();
+        }
+
+        private void btnSave_Click(object sender, EventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(rtbChat.Text))
+            {
+                MessageBox.Show("Kaydedilecek sohbet geçmişi bulunmuyor.", "Bilgi", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return;
+            }
+
+            using (SaveFileDialog sfd = new SaveFileDialog())
+            {
+                sfd.Filter = "Metin Dosyası (*.txt)|*.txt";
+                sfd.Title = "Sohbet Geçmişini Kaydet";
+                sfd.FileName = $"sohbet_{DateTime.Now:yyyyMMdd_HHmm}.txt";
+
+                if (sfd.ShowDialog() == DialogResult.OK)
+                {
+                    try
+                    {
+                        File.WriteAllText(sfd.FileName, rtbChat.Text, Encoding.UTF8);
+                        MessageBox.Show("Sohbet geçmişi başarıyla kaydedildi.", "Başarılı", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    }
+                    catch (Exception ex)
+                    {
+                        MessageBox.Show($"Dosya kaydedilirken hata oluştu: {ex.Message}", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    }
+                }
+            }
         }
 
         private async void btnSend_Click(object sender, EventArgs e)

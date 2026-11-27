@@ -17,6 +17,7 @@ namespace YMH219_ChatApp
         private Button btnConnectClient;
         private Button btnDisconnect;
         private Button btnClear;
+        private Button btnSave;
         private Label lblStatus;
         private RichTextBox rtbChat;
         private Panel panelBottom;
@@ -43,6 +44,7 @@ namespace YMH219_ChatApp
             this.btnConnectClient = new Button();
             this.btnDisconnect = new Button();
             this.btnClear = new Button();
+            this.btnSave = new Button();
             this.lblStatus = new Label();
             this.rtbChat = new RichTextBox();
             this.panelBottom = new Panel();
@@ -120,6 +122,17 @@ namespace YMH219_ChatApp
             this.btnDisconnect.Size = new Size(85, 30);
             this.btnDisconnect.Cursor = Cursors.Hand;
 
+            // btnSave
+            this.btnSave.Text = "Kaydet";
+            this.btnSave.BackColor = Color.FromArgb(13, 148, 136);
+            this.btnSave.ForeColor = Color.White;
+            this.btnSave.FlatStyle = FlatStyle.Flat;
+            this.btnSave.FlatAppearance.BorderSize = 0;
+            this.btnSave.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.btnSave.Location = new Point(455, 52);
+            this.btnSave.Size = new Size(95, 28);
+            this.btnSave.Cursor = Cursors.Hand;
+
             // btnClear
             this.btnClear.Text = "Temizle";
             this.btnClear.BackColor = Color.FromArgb(100, 116, 139);
@@ -136,7 +149,7 @@ namespace YMH219_ChatApp
             this.lblStatus.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
             this.lblStatus.ForeColor = Color.FromArgb(15, 118, 110);
             this.lblStatus.Location = new Point(14, 54);
-            this.lblStatus.Size = new Size(530, 26);
+            this.lblStatus.Size = new Size(430, 26);
             this.lblStatus.TextAlign = ContentAlignment.MiddleLeft;
 
             this.panelTop.Controls.Add(this.lblIp);
@@ -146,6 +159,7 @@ namespace YMH219_ChatApp
             this.panelTop.Controls.Add(this.btnStartServer);
             this.panelTop.Controls.Add(this.btnConnectClient);
             this.panelTop.Controls.Add(this.btnDisconnect);
+            this.panelTop.Controls.Add(this.btnSave);
             this.panelTop.Controls.Add(this.btnClear);
             this.panelTop.Controls.Add(this.lblStatus);
 
